@@ -2,6 +2,19 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Natal Matemático: Calcule e Pinte</title>
+<!-- Meta Pixel: Ebook Atividade de natal -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1473749561405061');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Natal Matemático: Calcule e Pinte',value:8.90,currency:'BRL'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1473749561405061&ev=PageView&noscript=1"/></noscript>
+<!-- Fim do Meta Pixel -->
 <meta name="description" content="30 atividades de Natal para a criança fazer conta e colorir. PDF pronto para imprimir por R$ 8,90.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8242b'/%3E%3Cpath d='M32 12 22 28h20zM32 22 18 40h28zM32 32 14 52h36z' fill='%2322aa50'/%3E%3Crect x='28' y='50' width='8' height='7' fill='%23784620'/%3E%3Ccircle cx='32' cy='10' r='4.5' fill='%23ffc828'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#c8242b">
@@ -113,4 +126,16 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:10px 16px 30p
 </section>
 </main>
 <footer>Natal Matemático: Calcule e Pinte • Pagamento processado pela Kiwify</footer>
+<script>
+// Leva os parâmetros do anúncio (utm, fbclid) para o checkout da Kiwify e avisa o pixel do clique em comprar
+(function(){
+  var qs = location.search.slice(1);
+  document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
+    if (qs) a.href += (a.href.indexOf('?') > -1 ? '&' : '?') + qs;
+    a.addEventListener('click', function(){
+      if (window.fbq) fbq('track','AddToCart',{content_name:'Natal Matemático: Calcule e Pinte',value:8.90,currency:'BRL'});
+    });
+  });
+})();
+</script>
 </body></html>
